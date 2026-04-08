@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>心の凪 — Nagi</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@400;500&family=Noto+Sans+JP:wght@300;400&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <div class="stars-layer" id="stars-layer" aria-hidden="true"></div>
+
+  <main class="app">
+    <header class="app-header">
+      <h1 class="title">心の凪<span class="title-sub">Nagi</span></h1>
+      <p class="subtitle">こたえを教えない、けれど ひとりにさせない 対話鏡</p>
+    </header>
+
+    <section class="dialog" id="dialog" aria-live="polite"></section>
+
+    <footer class="composer">
+      <textarea
+        id="input"
+        class="input"
+        placeholder="いま、どんな気持ちですか…"
+        rows="2"
+        aria-label="あなたの気持ちを書いてください"
+      ></textarea>
+      <div class="composer-actions">
+        <button id="send-btn" class="btn btn-primary" type="button">そっと、送る</button>
+        <button id="end-btn" class="btn btn-ghost" type="button">今日は、ここまで</button>
+      </div>
+    </footer>
+
+    <p class="disclaimer">
+      心の凪は、あなたの声をそっと聴くための場所です。医療行為や診断を行うものではありません。
+      強いつらさを感じているときは、<a href="tel:0120279338">よりそいホットライン（0120-279-338）</a>
+      や <a href="tel:0570783556">いのちの電話（0570-783-556）</a> にも、あなたの声を届けてみてください。
+    </p>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
